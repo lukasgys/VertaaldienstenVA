@@ -89,6 +89,14 @@ body {
     }
 }
 
+.logo-text p {
+    font-size: 12.5px;
+    margin-left: 3px;
+    margin-bottom: 2px;
+    color: black;
+    font-weight: 500;
+}
+
 .nav-link {
     font-family: var(--font-body);
     color: var(--color-gray-700);
