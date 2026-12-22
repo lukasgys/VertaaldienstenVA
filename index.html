@@ -1,491 +1,193 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vertaaldiensten VA - Beëdigd vertaler gespecialiseerd in Georgisch en Russisch. Professionele vertaaldiensten voor juridische, zakelijke en officiële documenten.">
-    <title>Vertaaldiensten VA - Beëdigd Vertaler Georgisch & Russisch</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vertaaldiensten VA, beëdigd vertaler Georgisch en Russisch</title>
+  <meta name="description" content="Victoria Avdalyan, beëdigd vertaler Georgisch en Russisch. Vertalingen van juridische, zakelijke en officiële documenten naar het Nederlands en omgekeerd.">
+  <meta name="theme-color" content="#d4af37">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <!-- Logo -->
-                <div class="logo" onclick="scrollToSection('home')">
-                    <img src="images/logo.svg" alt="VA">
-                    <span class="logo-text">Vertaaldiensten <br><p>Victoria Avdalyan © 2026</p></span>
-                </div>
+  <a class="skip" href="#main">Naar de inhoud</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#main">
+        <img src="images/logo-zwart.svg" alt="" width="51" height="43">
+        <span>Vertaaldiensten VA</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu>Menu</button>
+      <nav id="menu" class="menu" aria-label="Hoofdmenu">
+        <ul>
+          <li><a href="#diensten">Diensten</a></li>
+          <li><a href="#over">Over mij</a></li>
+          <li><a href="#waarom">Beëdigd vertalen</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-                <!-- Desktop Navigation -->
-                <nav class="nav-desktop">
-                    <button onclick="scrollToSection('home')" class="nav-link">Home</button>
-                    <button onclick="scrollToSection('over')" class="nav-link">Over Mij</button>
-                    <button onclick="scrollToSection('diensten')" class="nav-link">Diensten</button>
-                    <button onclick="scrollToSection('contact')" class="btn-primary">Contact</button>
-                </nav>
-
-                <!-- Mobile Menu Button -->
-                <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Toggle menu">
-                    <svg class="menu-icon" id="menuIcon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                    </svg>
-                </button>
-            </div>
-
-            <!-- Mobile Menu -->
-            <div class="mobile-menu" id="mobileMenu">
-                <button onclick="scrollToSection('home')" class="mobile-link">Home</button>
-                <button onclick="scrollToSection('over')" class="mobile-link">Over Mij</button>
-                <button onclick="scrollToSection('diensten')" class="mobile-link">Diensten</button>
-                <button onclick="scrollToSection('contact')" class="btn-primary">Contact</button>
-            </div>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Beëdigd vertaler Georgisch en Russisch</h1>
+          <p>Ik ben Victoria Avdalyan. Ik vertaal juridische, zakelijke en officiële documenten van het Georgisch en Russisch naar het Nederlands, en omgekeerd.</p>
+          <div class="actions">
+            <a class="btn" href="#contact">Vraag een offerte aan</a>
+            <a class="btn btn-line" href="tel:+32485023293">Bel +32 485 02 32 93</a>
+          </div>
         </div>
-    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-grid">
-                <!-- Text Content -->
-                <div class="hero-text">
-                    <div class="badge">Beëdigd Vertaler</div>
-                    <h1 class="hero-title">Victoria Avdalyan</h1>
-                    <p class="hero-subtitle">Beëdigd Vertaler | Georgisch & Russisch</p>
-                    <p class="hero-description">
-                        Professionele en accurate vertaaldiensten voor juridische, zakelijke en officiële documenten. 
-                        Met jarenlange ervaring en beëdigde status garandeer ik kwaliteit en betrouwbaarheid.
-                    </p>
-                    <div class="hero-buttons">
-                        <button onclick="scrollToSection('contact')" class="btn-primary">Vraag Offerte Aan</button>
-                        <a href="tel:+32485023293" class="btn-secondary">Bel Direct</a>
-                    </div>
-
-                    <!-- Contact Info -->
-                    <div class="hero-contact">
-                        <div class="contact-item">
-                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-                            </svg>
-                            <span>+32 485 02 32 93</span>
-                        </div>
-                        <div class="contact-item">
-                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                            </svg>
-                            <span>info@vertaaldiensten-va.be</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Image -->
-                <div class="hero-image-wrapper">
-                    <div class="hero-image">
-                        <img src="https://www.lextra-lingua.be/members/Profiles/jessicagodoychaparros_Profile/WhatsApp%20Image%202022-02-28%20at%2020.43.26%20(1).jpeg" alt="foto van Victoria Avdalyan">
-                    </div>
-                    <div class="hero-image-decoration"></div>
-                </div>
-            </div>
+        <!-- Voorbeeld: dezelfde titel in de drie talen. -->
+        <div class="paper" data-words>
+          <p class="word" lang="ka" data-ka>დაბადების მოწმობა</p>
+          <p class="word" lang="ru" data-ru>Свидетельство о рождении</p>
+          <p class="word word-nl" lang="nl" data-nl aria-live="polite">Geboorteakte</p>
+          <div class="choose" role="group" aria-label="Kies een document">
+            <button type="button" aria-pressed="true" data-ka="დაბადების მოწმობა" data-ru="Свидетельство о рождении">Geboorteakte</button>
+            <button type="button" aria-pressed="false" data-ka="ქორწინების მოწმობა" data-ru="Свидетельство о браке">Huwelijksakte</button>
+            <button type="button" aria-pressed="false" data-ka="დიპლომი" data-ru="Диплом">Diploma</button>
+            <button type="button" aria-pressed="false" data-ka="ხელშეკრულება" data-ru="Договор">Contract</button>
+            <button type="button" aria-pressed="false" data-ka="მართვის მოწმობა" data-ru="Водительское удостоверение">Rijbewijs</button>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="over" class="about">
-        <div class="container">
-            <div class="about-grid">
-                <!-- Image -->
-                <div class="about-image-wrapper">
-                    <div class="about-image">
-                        <img src="https://images.unsplash.com/photo-1758518730384-be3d205838e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGhhbmRzaGFrZSUyMGFncmVlbWVudCUyMHByb2Zlc3Npb25hbHxlbnwxfHx8fDE3NzIxNDY5ODB8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Professional business services">
-                    </div>
-                </div>
-
-                <!-- Content -->
-                <div class="about-content">
-                    <h2 class="section-title">Over mij</h2>
-
-                    <!-- Features -->
-                    <div class="features">
-                        <div class="feature">
-                            <div class="feature-icon">
-                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="feature-title">Beëdigd & Gecertificeerd</h3>
-                                <p class="feature-text">Officieel erkende vertalingen met juridische geldigheid</p>
-                            </div>
-                        </div>
-
-                        <div class="feature">
-                            <div class="feature-icon">
-                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="feature-title">Snelle Doorlooptijd</h3>
-                                <p class="feature-text">Efficiënte service zonder in te boeten op kwaliteit</p>
-                            </div>
-                        </div>
-
-                        <div class="feature">
-                            <div class="feature-icon">
-                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="feature-title">Vertrouwelijk & Discreet</h3>
-                                <p class="feature-text">Uw documenten worden met strikte vertrouwelijkheid behandeld</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="wrap block" id="diensten">
+      <div class="intro">
+        <h2>Wat ik voor u vertaal</h2>
+        <p>Beëdigde vertalingen van Georgisch en Russisch naar het Nederlands en omgekeerd, erkend door alle Belgische instanties en geschikt voor officieel gebruik.</p>
+      </div>
+      <ul class="services">
+        <li>
+          <h3>Juridische documenten</h3>
+          <p>Akten, contracten, processen-verbaal, gerechtelijke stukken en andere juridische documenten.</p>
+          <a href="#contact" data-service="Juridische documenten">Offerte<span class="sr"> voor juridische documenten</span></a>
+        </li>
+        <li>
+          <h3>Officiële documenten</h3>
+          <p>Diploma's, geboorteakten, huwelijksakten, rijbewijzen en andere officiële documenten.</p>
+          <a href="#contact" data-service="Officiële documenten">Offerte<span class="sr"> voor officiële documenten</span></a>
+        </li>
+        <li>
+          <h3>Zakelijke documenten</h3>
+          <p>Bedrijfsdocumenten, rapporten, correspondentie en commerciële overeenkomsten.</p>
+          <a href="#contact" data-service="Zakelijke documenten">Offerte<span class="sr"> voor zakelijke documenten</span></a>
+        </li>
+        <li>
+          <h3>Immigratiedocumenten</h3>
+          <p>Visumaanvragen, verblijfsvergunningen en andere documenten rond immigratie.</p>
+          <a href="#contact" data-service="Immigratiedocumenten">Offerte<span class="sr"> voor immigratiedocumenten</span></a>
+        </li>
+        <li>
+          <h3>Medische documenten</h3>
+          <p>Medische rapporten, recepten, patiëntendossiers en gezondheidsverklaringen.</p>
+          <a href="#contact" data-service="Medische documenten">Offerte<span class="sr"> voor medische documenten</span></a>
+        </li>
+        <li>
+          <h3>Academische documenten</h3>
+          <p>Transcripten, diploma's, certificaten en wetenschappelijke publicaties.</p>
+          <a href="#contact" data-service="Academische documenten">Offerte<span class="sr"> voor academische documenten</span></a>
+        </li>
+      </ul>
     </section>
 
-    <!-- Services Section -->
-    <section id="diensten" class="services">
-        <div class="container">
-            <!-- Header -->
-            <div class="services-header">
-                <h2 class="section-title">Vertaaldiensten</h2>
-                <p class="services-intro">
-                    Professionele beëdigde vertalingen van Georgisch en Russisch naar het Nederlands en omgekeerd. 
-                    Erkend door alle Belgische instanties en geschikt voor officieel gebruik.
-                </p>
-            </div>
-
-            <!-- Services Grid -->
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Juridische Documenten</h3>
-                    <p class="service-text">Akten, contracten, processen-verbaal, gerechtelijke stukken en andere juridische documenten</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Officiële Documenten</h3>
-                    <p class="service-text">Diploma's, geboorteakten, huwelijksakten, rijbewijzen en andere officiële documenten</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Zakelijke Documenten</h3>
-                    <p class="service-text">Bedrijfsdocumenten, rapporten, correspondentie en commerciële overeenkomsten</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Immigratie Documenten</h3>
-                    <p class="service-text">Visumaanvragen, verblijfsvergunningen en andere immigratiegerelateerde documenten</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Medische Documenten</h3>
-                    <p class="service-text">Medische rapporten, recepten, patiëntendossiers en gezondheidsverklaringen</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Academische Documenten</h3>
-                    <p class="service-text">Transcripten, diploma's, certificaten en wetenschappelijke publicaties</p>
-                </div>
-            </div>
-
-            <!-- Additional Info -->
-            <div class="services-info">
-                <div class="info-content">
-                    <div>
-                        <h3 class="info-title">Waarom Kiezen Voor Beëdigde Vertalingen?</h3>
-                        <p class="info-text">
-                            Beëdigde vertalingen zijn wettelijk vereist voor officiële procedures zoals:
-                        </p>
-                        <ul class="info-list">
-                            <li>
-                                <svg fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                                </svg>
-                                <span>Indiening bij gemeentebesturen, rechtbanken en overheidsinstanties</span>
-                            </li>
-                            <li>
-                                <svg fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                                </svg>
-                                <span>Aanvragen voor visa en verblijfsvergunningen</span>
-                            </li>
-                            <li>
-                                <svg fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                                </svg>
-                                <span>Erkenning van buitenlandse diploma's en certificaten</span>
-                            </li>
-                            <li>
-                                <svg fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                                </svg>
-                                <span>Notariële akten en juridische procedures</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="info-image">
-                        <img src="images/stempel.avif" alt="Legal documents translation">
-                    </div>
-                </div>
-            </div>
+    <section class="black" id="over">
+      <div class="wrap block about">
+        <div class="card" aria-hidden="true"><img src="images/logo-wit.svg" alt="" width="51" height="43"></div>
+        <div>
+          <h2>Over mij</h2>
+          <p class="big">Met jarenlange ervaring en een beëdigde status sta ik garant voor kwaliteit en betrouwbaarheid.</p>
+          <dl class="promises">
+            <div><dt>Beëdigd en gecertificeerd</dt><dd>Officieel erkende vertalingen met juridische geldigheid.</dd></div>
+            <div><dt>Snelle doorlooptijd</dt><dd>Efficiënt, zonder in te boeten op kwaliteit.</dd></div>
+            <div><dt>Vertrouwelijk en discreet</dt><dd>Uw documenten worden strikt vertrouwelijk behandeld.</dd></div>
+          </dl>
         </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="contact-grid">
-                <!-- Contact Info -->
-                <div class="contact-info">
-                    <h2 class="section-title">Neem Contact Op</h2>
-                    <p class="contact-intro">
-                        Heeft u vragen of wilt u een offerte aanvragen? Neem gerust contact met mij op. 
-                        Ik beantwoord uw vragen graag en help u verder met uw vertaalbehoeften.
-                    </p>
-
-                    <!-- Contact Details -->
-                    <div class="contact-details">
-                        <div class="contact-detail">
-                            <div class="contact-icon">
-                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="contact-detail-title">Telefoon</h3>
-                                <a href="tel:+32485023293" class="contact-detail-text">+32 485 02 32 93</a>
-                            </div>
-                        </div>
-
-                        <div class="contact-detail">
-                            <div class="contact-icon">
-                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="contact-detail-title">E-mail</h3>
-                                <a href="mailto:info@vertaaldiensten-va.be" class="contact-detail-text">info@vertaaldiensten-va.be</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Opening Hours -->
-                    <div class="opening-hours">
-                        <h3 class="opening-hours-title">Beschikbaarheid</h3>
-                        <div class="opening-hours-content">
-                            <div class="opening-hours-item">
-                                <span>Maandag - Vrijdag</span>
-                                <span class="opening-hours-time">09:00 - 18:00</span>
-                            </div>
-                            <div class="opening-hours-item">
-                                <span>Weekend</span>
-                                <span class="opening-hours-time">Op afspraak</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Contact Form -->
-                <div class="contact-form-wrapper">
-                    <h3 class="form-title">Vraag een Offerte Aan</h3>
-                    <form id="contactForm" class="contact-form">
-                        <div class="form-group">
-                            <label for="name" class="form-label">Naam *</label>
-                            <input type="text" id="name" name="name" required class="form-input" placeholder="Uw naam">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email" class="form-label">E-mail *</label>
-                            <input type="email" id="email" name="email" required class="form-input" placeholder="uw@email.com">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="phone" class="form-label">Telefoon</label>
-                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+32 ...">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="service" class="form-label">Type Vertaling *</label>
-                            <select id="service" name="service" required class="form-input">
-                                <option value="">Selecteer een type</option>
-                                <option value="Juridische Documenten">Juridische Documenten</option>
-                                <option value="Officiële Documenten">Officiële Documenten</option>
-                                <option value="Zakelijke Documenten">Zakelijke Documenten</option>
-                                <option value="Immigratie Documenten">Immigratie Documenten</option>
-                                <option value="Medische Documenten">Medische Documenten</option>
-                                <option value="Academische Documenten">Academische Documenten</option>
-                                <option value="Anders">Anders</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="message" class="form-label">Bericht *</label>
-                            <textarea id="message" name="message" required rows="5" class="form-input" placeholder="Beschrijf uw vertaalbehoeften..."></textarea>
-                        </div>
-
-                        <button type="submit" class="btn-submit">Verstuur Aanvraag</button>
-                    </form>
-                </div>
-            </div>
-        </div>
+    <section class="wrap block why" id="waarom">
+      <h2>Wanneer hebt u een beëdigde vertaling nodig?</h2>
+      <div>
+        <p>Een beëdigde vertaling is wettelijk vereist voor officiële procedures, zoals:</p>
+        <ul>
+          <li>documenten indienen bij een gemeente, rechtbank of overheidsinstantie</li>
+          <li>een visum of verblijfsvergunning aanvragen</li>
+          <li>een buitenlands diploma of certificaat laten erkennen</li>
+          <li>notariële akten en juridische procedures</li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <!-- Brand -->
-                <div class="footer-section">
-                    <h3 class="footer-title">Vertaaldiensten VA</h3>
-                    <p class="footer-text">
-                        Beëdigd vertaler gespecialiseerd in Georgisch en Russisch. 
-                        Professionele en betrouwbare vertaaldiensten voor al uw officiële documenten.
-                    </p>
-                </div>
-
-                <!-- Quick Links -->
-                <div class="footer-section">
-                    <h4 class="footer-heading">Snelle Links</h4>
-                    <ul class="footer-links">
-                        <li><button onclick="scrollToSection('home')">Home</button></li>
-                        <li><button onclick="scrollToSection('over')">Over Mij</button></li>
-                        <li><button onclick="scrollToSection('diensten')">Diensten</button></li>
-                        <li><button onclick="scrollToSection('contact')">Contact</button></li>
-                    </ul>
-                </div>
-
-                <!-- Contact Info -->
-                <div class="footer-section">
-                    <h4 class="footer-heading">Contact Informatie</h4>
-                    <ul class="footer-contact">
-                        <li>
-                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-                            </svg>
-                            <a href="tel:+32485023293">+32 485 02 32 93</a>
-                        </li>
-                        <li>
-                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                            </svg>
-                            <a href="mailto:info@vertaaldiensten-va.be">info@vertaaldiensten-va.be</a>
-                        </li>
-                        <li>
-                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
-                            </svg>
-                            <span>www.vertaaldiensten-va.be</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Bottom Bar -->
-            <div class="footer-bottom">
-                <p>© 2026 Vertaaldiensten VA. Alle rechten voorbehouden.</p>
-                <p>Victoria Avdalyan - Beëdigd Vertaler</p>
-            </div>
+    <section class="gold" id="contact">
+      <div class="wrap block contact">
+        <div>
+          <h2>Vraag een offerte aan</h2>
+          <p>Hebt u een vraag of wilt u een prijs? Bel, mail of vul het formulier in.</p>
+          <p class="direct"><a href="tel:+32485023293">+32 485 02 32 93</a></p>
+          <p class="direct"><a href="mailto:info@vertaaldiensten-va.be">info@vertaaldiensten-va.be</a></p>
+          <dl class="hours">
+            <div><dt>Maandag tot vrijdag</dt><dd>9.00 tot 18.00 uur</dd></div>
+            <div><dt>Weekend</dt><dd>Op afspraak</dd></div>
+          </dl>
         </div>
-    </footer>
 
-    <script>
-        // Mobile Menu Toggle
-        function toggleMenu() {
-            const mobileMenu = document.getElementById('mobileMenu');
-            const menuIcon = document.getElementById('menuIcon');
-            mobileMenu.classList.toggle('active');
-            
-            if (mobileMenu.classList.contains('active')) {
-                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
-            } else {
-                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
-            }
-        }
+        <form id="contactForm">
+          <div class="field">
+            <label for="name">Naam</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Telefoon <span>(niet verplicht)</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="service">Soort document</label>
+            <select id="service" name="service" required>
+              <option value="">Kies een soort</option>
+              <option>Juridische documenten</option>
+              <option>Officiële documenten</option>
+              <option>Zakelijke documenten</option>
+              <option>Immigratiedocumenten</option>
+              <option>Medische documenten</option>
+              <option>Academische documenten</option>
+              <option>Iets anders</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="direction">Van en naar</label>
+            <select id="direction" name="direction">
+              <option>Georgisch naar Nederlands</option>
+              <option>Nederlands naar Georgisch</option>
+              <option>Russisch naar Nederlands</option>
+              <option>Nederlands naar Russisch</option>
+            </select>
+          </div>
+          <div class="field wide">
+            <label for="message">Uw vraag</label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="message-help"></textarea>
+            <small id="message-help">Vermeld het aantal pagina's en wanneer u de vertaling nodig hebt.</small>
+          </div>
+          <div class="wide">
+            <button class="btn" type="submit">Open de aanvraag in uw mail</button>
+            <p class="note" role="status" data-status>Uw mailprogramma opent met de ingevulde aanvraag. Voeg daar een scan of foto van uw document toe.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
 
-        // Smooth Scroll
-        function scrollToSection(id) {
-            const element = document.getElementById(id);
-            if (element) {
-                element.scrollIntoView({ behavior: 'smooth' });
-                // Close mobile menu if open
-                const mobileMenu = document.getElementById('mobileMenu');
-                if (mobileMenu.classList.contains('active')) {
-                    toggleMenu();
-                }
-            }
-        }
-
-        // Contact Form Submission
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const phone = document.getElementById('phone').value;
-            const service = document.getElementById('service').value;
-            const message = document.getElementById('message').value;
-            
-            const subject = encodeURIComponent(`Offerteaanvraag - ${service || 'Vertaling'}`);
-            const body = encodeURIComponent(
-                `Naam: ${name}\nE-mail: ${email}\nTelefoon: ${phone}\n\nType vertaling: ${service}\n\nBericht:\n${message}`
-            );
-            
-            window.location.href = `mailto:info@vertaaldiensten-va.be?subject=${subject}&body=${body}`;
-        });
-
-        // Header Scroll Effect
-        let lastScroll = 0;
-        window.addEventListener('scroll', () => {
-            const header = document.querySelector('.header');
-            const currentScroll = window.pageYOffset;
-            
-            if (currentScroll > 100) {
-                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
-            } else {
-                header.style.boxShadow = 'none';
-            }
-            
-            lastScroll = currentScroll;
-        });
-    </script>
+  <footer class="foot">
+    <div class="wrap">
+      <p>Vertaaldiensten VA, Victoria Avdalyan</p>
+      <p>Beëdigd vertaler Georgisch en Russisch</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
