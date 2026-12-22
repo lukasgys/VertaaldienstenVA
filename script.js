@@ -42,6 +42,6 @@
     window.location.href = 'mailto:info@vertaaldiensten-va.be?subject=' + encodeURIComponent(subject) +
       '&body=' + encodeURIComponent(lines.join('\r\n'));
     document.querySelector('[data-status]').textContent =
-      'Opent er geen mailprogramma? Mail dan naar info@vertaaldiensten-va.be of bel +32 485 02 32 93.';
+      'Opent er geen mailprogramma? Mail dan naar info@vertaaldiensten-va.be.';
   });
 })();
